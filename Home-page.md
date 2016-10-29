@@ -1,3 +1,0 @@
-Главная страница вики.
-
-[Форматы файлов](https://github.com/Kinrany/GraphEditor/wiki/%D0%A4%D0%BE%D1%80%D0%BC%D0%B0%D1%82%D1%8B-%D1%84%D0%B0%D0%B9%D0%BB%D0%BE%D0%B2)
